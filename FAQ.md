@@ -16,6 +16,10 @@ Nope, the changes are instantly live!
 
 Check to make sure that there are no partial entries in the `WebPages` table, including blank rows.
 
+## Where can I find cool images?
+
+Check out [Deviant Art](https://www.deviantart.com/) and search or browse for images there. Be sure to use images that are licensed for free use.
+
 # Airtable
 
 ## How does Airtable work?
