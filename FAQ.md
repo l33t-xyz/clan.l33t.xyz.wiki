@@ -22,11 +22,11 @@ Check to make sure that there are no partial entries in the `WebPages` table, in
 
 The frontend app (written in NextJS + React) is hosted by <Vercel.com>. The data and content for your website are on Airtable. There is a middle layer API that processes all of the Airtable content into a JSON payload used to inform the rendering of the frontend app, which is hosted on l33t.xyz's server.
 
-# How does Airtable work?
+## How does Airtable work?
 
 If you've used Google Spreadsheets, think of that. Airtable is essentially like a super-powered Google Spreadsheets or SQL database that allows collaborators to edit a DB in the cloud.
 
-# Is Airtable free?
+## Is Airtable free?
 
 If you don't use their add-ons, it's free. For most cases, the free plan is good enough. It allows unlimited collaborators, unlimited bases, up to 1200 records per base (that's a lot of clan web pages for your site!), 2GB of attachments per base, multiple views, and a 2-week revision history.
 
@@ -38,7 +38,7 @@ For additional information on whether it's worth upgrading, see [Airtable pricin
 
 For now, it's free, but tips are appreciated, to support ongoing development and also web hosting.
 
-# I'd like to tip you!
+## I'd like to tip you!
 
 Well, alright, if you insist!
 
