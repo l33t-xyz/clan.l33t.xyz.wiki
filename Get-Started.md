@@ -1,0 +1,1 @@
+Currently, we are only doing manual onboarding. To get set up, please contact `Ruhamah` on Aardwolf, or email <clan@l33t.xyz>.
