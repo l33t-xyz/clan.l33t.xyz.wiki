@@ -2,7 +2,7 @@
 
 ## I'd like to use `clan.l33t.xyz`! How do I get a clan website?
 
-Currently, we are only doing manual onboarding. To get set up, please contact `Ruhamah` on Aardwolf, or email clan@l33t.xyz.
+Currently, we are only doing manual onboarding. To get set up, please contact `Ruhamah` on Aardwolf, or email <clan@l33t.xyz>.
 
 ## How do I edit a page?
 
