@@ -8,7 +8,11 @@
 
 In addition to the Quick Start instructions, here are some additional details to help you set up your clan website successfully.
 
-## `List` view
+## `WebPages` table
+
+Most of the time, you will be in the `WebPages` table.
+
+### `List` view
 
 In the `List` view, the fields that you can edit are:
 
@@ -22,8 +26,23 @@ In the `List` view, the fields that you can edit are:
 - `created_at` - the date and time this page was created, an automatically populated field
 - `updated_at` the date and time this page was last updated, an automatically populated field
 
-## `Gallery` view
+### `Gallery` view
 
 The `Gallery` view is like the storyboard for your website, to help you see all of your pages at a glance, the header image, and a preview of the content. Click on one of the items to bring up the editor, where you will have larger-sized input fields to edit the content.
 
 When you are done editing, simply click out of the edit box.
+
+## `SiteMeta` table
+
+The `SiteMeta` table currently is a table that stores additional configuration options for your website.
+
+Currently, there is only one row, named `settings`, and one column, `theme`, which sets a color theme for your website.
+
+The available themes are:
+
+- `default`
+- `dark-inferno`
+- `dark-forest`
+- `dark-steel-blue`
+- `dark-bronze`
+- `dark-amethyst`
