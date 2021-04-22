@@ -24,11 +24,15 @@ If you've used Google Spreadsheets, think of that. Airtable is essentially like 
 
 # Is Airtable free?
 
-If you don't use their add-ons, it's free.
+If you don't use their add-ons, it's free. For most cases, the free plan is good enough. It allows unlimited collaborators, unlimited bases, up to 1200 records per base (that's a lot of clan web pages for your site!), 2GB of attachments per base, multiple views, and a 2-week revision history.
+
+The paid plans start at $10 per user per month... so in our humble opinion, it's not really worth upgrading unless the clan is really large and somehow generating revenue or merits having more serious features like more records, more attachments, and 6-month or more revision and snapshot history.
+
+For additional information on whether it's worth upgrading, see [Airtable pricing](https://airtable.com/pricing).
 
 # Is clan.l33t.xyz free?
 
-For now, it's free, but tips are appreciated, to support development and also web hosting.
+For now, it's free, but tips are appreciated, to support ongoing development and also web hosting.
 
 # I'd like to tip you!
 
