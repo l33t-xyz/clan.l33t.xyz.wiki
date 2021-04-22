@@ -38,7 +38,7 @@ For now, it's free, but tips are appreciated, to support ongoing development and
 
 Well, alright, if you insist!
 
-PayPal: hello@l33t.xyz or <https://paypal.me/l33tdotxyz>
+PayPal: <https://paypal.me/l33tdotxyz> or hello@l33t.xyz
 
 In-game tips for Aardwolf also appreciated (QPs, TPs, gold, or special items): send a tell to `Ruhamah`
 
