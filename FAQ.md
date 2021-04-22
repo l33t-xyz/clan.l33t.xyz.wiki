@@ -1,14 +1,22 @@
-# Where is clan.l33t.xyz hosted?
+# Clan Website
 
-The frontend app (written in NextJS + React) is hosted by <Vercel.com>. The data and content for your website are on Airtable. There is a middle layer API that processes all of the Airtable content into a JSON payload used to inform the rendering of the frontend app, which is hosted on l33t.xyz's server.
+## How do I edit a page?
 
-#  Once we make whatever changes in the DB, do we have to do something in particular to update the website?
+See [Guide: Creating or Editing a Page](Guide:-Creating-or-Editing-a-Page)
+
+##  Once we make whatever changes in the DB, do we have to do something in particular to update the website?
 
 Nope, the changes are instantly live!
 
-# My webpage isn't loading...
+## My webpage isn't loading...
 
 Check to make sure that there are no partial entries in the `WebPages` table.
+
+# Miscellaneous
+
+## Where is clan.l33t.xyz hosted?
+
+The frontend app (written in NextJS + React) is hosted by <Vercel.com>. The data and content for your website are on Airtable. There is a middle layer API that processes all of the Airtable content into a JSON payload used to inform the rendering of the frontend app, which is hosted on l33t.xyz's server.
 
 # How does Airtable work?
 
@@ -29,3 +37,4 @@ Well, alright, if you insist!
 PayPal: hello@l33t.xyz
 
 In-game tips for Aardwolf also appreciated (QPs, TPs, gold, or special items): send a tell to `Ruhamah`
+
