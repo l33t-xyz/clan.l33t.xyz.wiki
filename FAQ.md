@@ -2,7 +2,7 @@
 
 ## How do I edit a page?
 
-See [Guide: Creating or Editing a Page](Guide:-Creating-or-Editing-a-Page)
+See [Guide: Creating or Editing a Page](Guide%3A-Creating-or-Editing-a-Page)
 
 ##  Once we make whatever changes in the DB, do we have to do something in particular to update the website?
 
