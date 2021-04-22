@@ -1,5 +1,9 @@
 # Clan Website
 
+## I'd like to use `clan.l33t.xyz`! How do I get a page?
+
+Currently, we are only doing manual onboarding. To get set up, please contact `Ruhamah` on Aardwolf, or email hello@l33t.xyz.
+
 ## How do I edit a page?
 
 See [Guide: Creating or Editing a Page](Guide%3A-Creating-or-Editing-a-Page)
@@ -41,4 +45,3 @@ Well, alright, if you insist!
 PayPal: <https://paypal.me/l33tdotxyz> or hello@l33t.xyz
 
 In-game tips for Aardwolf also appreciated (QPs, TPs, gold, or special items): send a tell to `Ruhamah`
-
