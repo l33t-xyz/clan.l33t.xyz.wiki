@@ -2,11 +2,11 @@
 
 ## I'd like to use `clan.l33t.xyz`! How do I get a clan website?
 
-Currently, we are only doing manual onboarding. To get set up, please contact `Ruhamah` on Aardwolf, or email <clan@l33t.xyz>.
+See [Get Started](Get-Started).
 
 ## How do I edit a page?
 
-See [Guide: Creating or Editing a Page](Guide%3A-Creating-or-Editing-a-Page)
+See [Guide: Creating or Editing a Page](Guide%3A-Creating-or-Editing-a-Page).
 
 ##  Once we make whatever changes in the DB, do we have to do something in particular to update the website?
 
@@ -14,7 +14,7 @@ Nope, the changes are instantly live!
 
 ## My webpage isn't loading...
 
-Check to make sure that there are no partial entries in the `WebPages` table.
+Check to make sure that there are no partial entries in the `WebPages` table, including blank rows.
 
 # Miscellaneous
 
