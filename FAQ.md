@@ -16,11 +16,7 @@ Nope, the changes are instantly live!
 
 Check to make sure that there are no partial entries in the `WebPages` table, including blank rows.
 
-# Miscellaneous
-
-## Where is clan.l33t.xyz hosted?
-
-The frontend app (written in NextJS + React) is hosted by <Vercel.com>. The data and content for your website are on Airtable. There is a middle layer API that processes all of the Airtable content into a JSON payload used to inform the rendering of the frontend app, which is hosted on l33t.xyz's server.
+# Airtable
 
 ## How does Airtable work?
 
@@ -33,6 +29,12 @@ If you don't use their add-ons, it's free. For most cases, the free plan is good
 The paid plans start at $10 per user per month... so in our humble opinion, it's not really worth upgrading unless the clan is really large and somehow generating revenue or merits having more serious features like more records, more attachments, and 6-month or more revision and snapshot history.
 
 For additional information on whether it's worth upgrading, see [Airtable pricing](https://airtable.com/pricing).
+
+# Miscellaneous
+
+## Where is clan.l33t.xyz hosted?
+
+The frontend app (written in NextJS + React) is hosted by <Vercel.com>. The data and content for your website are on Airtable. There is a middle layer API that processes all of the Airtable content into a JSON payload used to inform the rendering of the frontend app, which is hosted on l33t.xyz's server.
 
 ## Is clan.l33t.xyz free?
 
