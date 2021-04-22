@@ -1,6 +1,6 @@
 # Clan Website
 
-## I'd like to use `clan.l33t.xyz`! How do I get a page?
+## I'd like to use `clan.l33t.xyz`! How do I get a clan website?
 
 Currently, we are only doing manual onboarding. To get set up, please contact `Ruhamah` on Aardwolf, or email hello@l33t.xyz.
 
