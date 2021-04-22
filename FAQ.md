@@ -34,7 +34,7 @@ The paid plans start at $10 per user per month... so in our humble opinion, it's
 
 For additional information on whether it's worth upgrading, see [Airtable pricing](https://airtable.com/pricing).
 
-# Is clan.l33t.xyz free?
+## Is clan.l33t.xyz free?
 
 For now, it's free, but tips are appreciated, to support ongoing development and also web hosting.
 
