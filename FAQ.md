@@ -1,0 +1,31 @@
+# Where is clan.l33t.xyz hosted?
+
+The frontend app (written in NextJS + React) is hosted by <Vercel.com>. The data and content for your website are on Airtable. There is a middle layer API that processes all of the Airtable content into a JSON payload used to inform the rendering of the frontend app, which is hosted on l33t.xyz's server.
+
+#  Once we make whatever changes in the DB, do we have to do something in particular to update the website?
+
+Nope, the changes are instantly live!
+
+# My webpage isn't loading...
+
+Check to make sure that there are no partial entries in the `WebPages` table.
+
+# How does Airtable work?
+
+If you've used Google Spreadsheets, think of that. Airtable is essentially like a super-powered Google Spreadsheets or SQL database that allows collaborators to edit a DB in the cloud.
+
+# Is Airtable free?
+
+If you don't use their add-ons, it's free.
+
+# Is clan.l33t.xyz free?
+
+For now, it's free, but tips are appreciated, to support development and also web hosting.
+
+# I'd like to tip you!
+
+Well, alright, if you insist!
+
+PayPal: hello@l33t.xyz
+
+In-game tips for Aardwolf also appreciated (QPs, TPs, gold, or special items): send a tell to `Ruhamah`
